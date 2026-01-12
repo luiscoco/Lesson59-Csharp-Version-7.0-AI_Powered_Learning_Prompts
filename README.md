@@ -23,11 +23,11 @@ Outcome
 You should understand C# 7.0 as a response to runtime reality, not theoretical language design.
 ________________________________________
 
-### Practice Set 2 — Making Data Flow Visible
+## Practice Set 2 — Making Data Flow Visible
 
 (Your AI assistant acts as a Clarity Refactorer)
 
-## Prompt 2: Out Variables and Intent
+### Prompt 2: Out Variables and Intent
 
 Ask:
 

@@ -159,30 +159,53 @@ Outcome
 
 You should clearly separate intent-clarity features from mechanical optimization features.
 ________________________________________
-Practice Set 8 — Evaluating with the Evolution Framework
+
+## Practice Set 8 — Evaluating with the Evolution Framework
+
 (Your AI assistant acts as a Language Strategist)
-Prompt 8: Evolution Assessment
+
+### Prompt 8: Evolution Assessment
+
 Ask:
+
 “Evaluate C# 7.0 using the evolution framework: what problems it solved, what trade-offs it introduced, and what future versions it enabled.”
+
 Focus on:
+
 •	Data flow as a first-class concern
+
 •	Memory and performance awareness
+
 •	The path toward Span<T> and high-performance APIs
+
 Outcome
+
 You should see C# 7.0 as a bridge release—quiet, but foundational.
 ________________________________________
-Final Reflection Prompt
+
+## Final Reflection Prompt
+
 (Your AI assistant acts as a Senior Architect)
-Prompt 9: Retrospective Insight
+
+### Prompt 9: Retrospective Insight
+
 Ask:
+
 “Why does C# 7.0 mark the moment when C# starts treating memory and data movement as explicit design concerns?”
+
 Outcome
+
 You should understand why modern high-performance C# starts here, not later.
 ________________________________________
-Key Takeaway Reinforcement
-•	C# 7.0 made data flow explicit
-•	APIs became more expressive with less ceremony
-•	Control flow gained semantic meaning
-•	Performance tools entered the language responsibly
-•	C# began preparing for a high-performance future
 
+## Key Takeaway Reinforcement
+
+•	C# 7.0 made data flow explicit
+
+•	APIs became more expressive with less ceremony
+
+•	Control flow gained semantic meaning
+
+•	Performance tools entered the language responsibly
+
+•	C# began preparing for a high-performance future
